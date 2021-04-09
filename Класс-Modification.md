@@ -23,5 +23,5 @@ Instantiate(someObject)
 ```C#
 physObject = ModItem.CreatePhysicalObject(string name, Sprite sprite); // And this will return gameObject, which you can use in your purposes
 ```
-# Data
+# Данные
 Чекни мать [SpawnableData](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/SpawnableData-Class)
